@@ -1,0 +1,2 @@
+### Zarządzanie projektem:
+Do tworzenia plików .vcproj i makefile używamy programu [bakefile](http://bakefile.org/). Szczegółowy instrukcja jego użycia znajduje się na stronie, a edycji projektu dokonujemy w pliku _AngryZPR.bkl_. Edytowanie projektu w Visualu nie zmienia tego pliku, więc wszystkie zmiany struktury projektu należy zapisywac w podanym pliku *.bkl, a następnie sprawdzić jakie dają one następstwa w wygenerowanym pliku .vcproj. 
